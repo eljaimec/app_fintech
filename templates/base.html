@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block titulo %}Mi FinTech{% endblock %}</title>
+    <style>
+        /* Estilos sencillos para que se vea ordenado */
+        body { font-family: Arial, sans-serif; max-width: 460px;
+               margin: 40px auto; padding: 0 20px; }
+        input, button { padding: 10px; margin: 6px 0; width: 100%;
+                        box-sizing: border-box; }
+        button { background: #2563eb; color: #fff; border: none;
+                 border-radius: 6px; cursor: pointer; }
+        .error { color: #b00020; }   /* rojo para errores  */
+        .exito { color: #0a7d28; }   /* verde para éxito   */
+        table { width: 100%; border-collapse: collapse; }
+        th, td { border: 1px solid #ccc; padding: 8px; }
+    </style>
+</head>
+<body>
+    <!-- Aquí cada página insertará su propio contenido -->
+    {% block contenido %}{% endblock %}
+</body>
+</html>

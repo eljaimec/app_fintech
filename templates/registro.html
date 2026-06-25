@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block titulo %}Registro{% endblock %}
+
+{% block contenido %}
+    <h1>Crear cuenta</h1>
+
+    <!-- Estos mensajes SOLO aparecen si la vista los envió -->
+    {% if error %}<p class="error">{{ error }}</p>{% endif %}
+    {% if exito %}<p class="exito">{{ exito }}</p>{% endif %}
+
+    <!-- method="POST" = vamos a ENVIAR datos.
+         action = a qué dirección los enviamos (la URL llamada 'registro'). -->
+    <form method="POST" action="{% url 'registro' %}">
+
+        {% csrf_token %}   <!-- escudo de seguridad obligatorio de Django -->
+
+        <label>Nombre de usuario</label>
+        <!-- el name="usuario" es la etiqueta con la que Python recibe este dato -->
+        <input type="text" name="usuario">
+
+        <label>Contraseña</label>
+        <input type="password" name="contrasena">
+
+        <button type="submit">Registrarme</button>
+    </form>
+{% endblock %}

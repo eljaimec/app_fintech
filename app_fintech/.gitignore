@@ -1,0 +1,10 @@
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# La base de datos (cada quien crea la suya con 'migrate')
+db.sqlite3
+
+# Ambientes y secretos
+.env
+.venv/
